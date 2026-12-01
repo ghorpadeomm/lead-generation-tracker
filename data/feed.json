@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T04:03:47+00:00",
+  "updated_at": "2026-12-01T17:43:20+00:00",
   "items": [
     {
       "id": "NTPC-272007d2",
@@ -53,6 +53,23 @@
       "first_seen": "2026-11-27T09:52:54+00:00"
     },
     {
+      "id": "NTPC-15091cd4",
+      "kind": "tender",
+      "title": "Land and Power Evacuation Package for Development of 600 MW ISTS connected Solar PV Projects in Tumkur Region, Karnataka. (opens in a new ta",
+      "org": "NTPC Ltd",
+      "source": "NTPC Portal",
+      "source_url": "https://ntpctender.ntpc.co.in/NITDetails/NITs/28312",
+      "state": "Karnataka",
+      "value": null,
+      "capacity": 600.0,
+      "deadline": "2026-12-05",
+      "detected": "2026-12-01",
+      "owner": "Unassigned",
+      "note": "6 | NRE-CS-5827-004(L)-9 Corrigendum | Land and Power Evacuation Package for Development of 600 MW ISTS connected Solar PV Projects in Tumkur Region, Karnataka. (opens in a new tab) Renewable Energy | Renewable Energy | 05 Dec 2026 5:00 PM | View tender NRE-CS-5827-004(L)-9 (open",
+      "priority": 100,
+      "first_seen": "2026-12-01T17:43:20+00:00"
+    },
+    {
       "id": "SECI-4ac07ea4",
       "kind": "tender",
       "title": "700 MW ISTS-Connected Solar PV Power Projects in India under TBCB (C&I-1)",
@@ -87,6 +104,23 @@
       "first_seen": "2026-10-25T06:27:57+00:00"
     },
     {
+      "id": "SECI-a56334b6",
+      "kind": "tender",
+      "title": "Request for Selection (RfS) of Solar Power Developer for setting up of 3680 kW Grid-Connected Rooftop Solar PV Projects on NDMC Buildings un",
+      "org": "SECI",
+      "source": "SECI Portal",
+      "source_url": "https://www.seci.co.in/tender-details/Ympw",
+      "state": "Pan-India",
+      "value": null,
+      "capacity": 3.68,
+      "deadline": "2026-12-08",
+      "detected": "2026-12-01",
+      "owner": "Unassigned",
+      "note": " | SECI000287 | SECI-2026-TN000033 | SECI/C&P/IPP/11/0010/26-27 | Request for Selection (RfS) of Solar Power Developer for setting up of 3680 kW Grid-Connected Rooftop Solar PV Projects on NDMC Buildings under RESCO Mode through Tariff-based Competitive Bidding (RTSPV T-XV) | 07/",
+      "priority": 75,
+      "first_seen": "2026-10-25T06:27:57+00:00"
+    },
+    {
       "id": "SECI-dc3147f9",
       "kind": "tender",
       "title": "RfS for setting up of 4083.75 kW Grid-Connected Rooftop Solar PV Projects under RESCO mode at Constituent Colleges/Institutions of Central A",
@@ -100,23 +134,6 @@
       "detected": "2026-12-01",
       "owner": "Unassigned",
       "note": " | SECI000281 | SECI-2026-TN000028 | SECI/C&P/IPP/11/0008/26-27 | RfS for setting up of 4083.75 kW Grid-Connected Rooftop Solar PV Projects under RESCO mode at Constituent Colleges/Institutions of Central Agricultural University (CAU), Imphal - North Eastern Region (RTSPV T-XIII)",
-      "priority": 75,
-      "first_seen": "2026-10-25T06:27:57+00:00"
-    },
-    {
-      "id": "SECI-a56334b6",
-      "kind": "tender",
-      "title": "Request for Selection (RfS) of Solar Power Developer for setting up of 3680 kW Grid-Connected Rooftop Solar PV Projects on NDMC Buildings un",
-      "org": "SECI",
-      "source": "SECI Portal",
-      "source_url": "https://www.seci.co.in/tender-details/Ympw",
-      "state": "Pan-India",
-      "value": null,
-      "capacity": 3.68,
-      "deadline": "2026-12-01",
-      "detected": "2026-12-01",
-      "owner": "Unassigned",
-      "note": " | SECI000287 | SECI-2026-TN000033 | SECI/C&P/IPP/11/0010/26-27 | Request for Selection (RfS) of Solar Power Developer for setting up of 3680 kW Grid-Connected Rooftop Solar PV Projects on NDMC Buildings under RESCO Mode through Tariff-based Competitive Bidding (RTSPV T-XV) | 07/",
       "priority": 75,
       "first_seen": "2026-10-25T06:27:57+00:00"
     },
