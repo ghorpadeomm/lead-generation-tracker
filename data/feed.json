@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T03:07:05+00:00",
+  "updated_at": "2026-12-08T12:01:53+00:00",
   "items": [
     {
       "id": "SECI-4ac07ea4",
@@ -34,6 +34,23 @@
       "note": "1 | GEM/2026/B/8324610 | Supply, Installation, Commissioning & Comprehensive O&M and AMC of Robotic\r\nDry Module Cleaning System at 296MW Fatehgarh Solar PV Plant, Jaisalmer, Rajasthan (opens in a new tab) Renewable Energy | Renewable Energy | 21 Dec 2026 5:00 PM | View tender GEM",
       "priority": 77,
       "first_seen": "2026-12-07T10:08:57+00:00"
+    },
+    {
+      "id": "SECI-d39f050c",
+      "kind": "tender",
+      "title": "Request for Selection (RfS Document) of Solar Power Developers for Setting up of 11,159 kW Grid-Connected Rooftop Solar PV Projects under RE",
+      "org": "SECI",
+      "source": "SECI Portal",
+      "source_url": "https://www.seci.co.in/tender-details/Ympy",
+      "state": "Pan-India",
+      "value": null,
+      "capacity": 11.16,
+      "deadline": "2026-12-15",
+      "detected": "2026-12-08",
+      "owner": "Unassigned",
+      "note": " | SECI000285 | SECI-2026-TN000031 | SECI/C&P/IPP/11/0009/26-27 | Request for Selection (RfS Document) of Solar Power Developers for Setting up of 11,159 kW Grid-Connected Rooftop Solar PV Projects under RESCO Mode through Tariff-Based Competitive Bidding (RTSPV-Tranche-XIV) | 01",
+      "priority": 76,
+      "first_seen": "2026-10-25T06:27:57+00:00"
     },
     {
       "id": "SECI-d2c77583",
@@ -101,23 +118,6 @@
       "owner": "Unassigned",
       "note": " | SECI000284 | SECI-2026-TN000030 | SECI/C&P/OP/11/0007/26-27 | Tender for Design, Engineering, Supply, Construction, Erection, Testing, Commissioning and O&M of ISTS-Connected 60 MW (AC) Solar PV Power Plant at Gaya, Bihar, India | 30/09/2026 | 18/12/2026 | View Details",
       "priority": 65,
-      "first_seen": "2026-10-25T06:27:57+00:00"
-    },
-    {
-      "id": "SECI-d39f050c",
-      "kind": "tender",
-      "title": "Request for Selection (RfS Document) of Solar Power Developers for Setting up of 11,159 kW Grid-Connected Rooftop Solar PV Projects under RE",
-      "org": "SECI",
-      "source": "SECI Portal",
-      "source_url": "https://www.seci.co.in/tender-details/Ympy",
-      "state": "Pan-India",
-      "value": null,
-      "capacity": 11.16,
-      "deadline": "2026-12-01",
-      "detected": "2026-12-08",
-      "owner": "Unassigned",
-      "note": " | SECI000285 | SECI-2026-TN000031 | SECI/C&P/IPP/11/0009/26-27 | Request for Selection (RfS Document) of Solar Power Developers for Setting up of 11,159 kW Grid-Connected Rooftop Solar PV Projects under RESCO Mode through Tariff-Based Competitive Bidding (RTSPV-Tranche-XIV) | 01",
-      "priority": 63,
       "first_seen": "2026-10-25T06:27:57+00:00"
     },
     {
