@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:43:56+00:00",
+  "updated_at": "2026-12-16T12:40:26+00:00",
   "items": [
     {
       "id": "SECI-2a037ca0",
@@ -96,10 +96,10 @@
       "state": "Pan-India",
       "value": null,
       "capacity": null,
-      "deadline": "2026-12-14",
+      "deadline": "2026-12-28",
       "detected": "2026-12-16",
       "owner": "Unassigned",
-      "note": " | SECI000295 | SECI-2026-TN000036 | SECI/C&P/PMC/11/07/2025-26 | RfS for setting up Solar PV Power Project for NHAI (Phase-I) under Tariff-Based Competitive Bidding | 28/10/2026 | 14/12/2026 | View Details",
+      "note": " | SECI000295 | SECI-2026-TN000036 | SECI/C&P/PMC/11/07/2025-26 | RfS for setting up Solar PV Power Project for NHAI (Phase-I) under Tariff-Based Competitive Bidding | 28/10/2026 | 28/12/2026 | View Details",
       "priority": 62,
       "first_seen": "2026-12-14T15:59:25+00:00"
     },
