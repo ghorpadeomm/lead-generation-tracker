@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:31:05+00:00",
+  "updated_at": "2026-12-17T18:34:34+00:00",
   "items": [
     {
       "id": "SECI-2a037ca0",
@@ -17,6 +17,23 @@
       "note": " | SECI000305 | SECI-2026-TN000040 | SECI/C&P/IPP/11/0014/26-27 | RfS for Setting up of 1200 MW ISTS-Connected Solar PV Power Projects with 1200 MW/ 4800 MWh BESS in Pang, Leh District, Union Territory of Ladakh | 15/12/2026 | 15/01/2027 | View Details",
       "priority": 100,
       "first_seen": "2026-12-15T20:36:23+00:00"
+    },
+    {
+      "id": "NTPC-7d662678",
+      "kind": "tender",
+      "title": "EPC PACKAGE WITH LAND FOR DEVELOPMENT OF UP TO 1200MW (900MW+300MW) ISTS\r\nCONNECTED GROUND MOUNTED SOLAR PV PROJECT NEAR ANANTAPUR SOLAR PRO",
+      "org": "NTPC Ltd",
+      "source": "NTPC Portal",
+      "source_url": "https://ntpctender.ntpc.co.in/NITDetails/NITs/30428",
+      "state": "Pan-India",
+      "value": null,
+      "capacity": 1200.0,
+      "deadline": "2026-12-21",
+      "detected": "2026-12-17",
+      "owner": "Unassigned",
+      "note": "6 | NRE-CS-5847-004(EPC)-9 Corrigendum | EPC PACKAGE WITH LAND FOR DEVELOPMENT OF UP TO 1200MW (900MW+300MW) ISTS\r\nCONNECTED GROUND MOUNTED SOLAR PV PROJECT NEAR ANANTAPUR SOLAR PROJECT\r\n(A.P.) OF NTPC REL (opens in a new tab) Renewable Energy | Renewable Energy | 21 Dec 2026 5:0",
+      "priority": 100,
+      "first_seen": "2026-12-17T18:34:34+00:00"
     },
     {
       "id": "SECI-4ac07ea4",
