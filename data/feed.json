@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T07:33:52+00:00",
+  "updated_at": "2026-12-21T21:47:26+00:00",
   "items": [
     {
       "id": "SECI-2a037ca0",
@@ -19,23 +19,6 @@
       "first_seen": "2026-12-15T20:36:23+00:00"
     },
     {
-      "id": "NTPC-7d662678",
-      "kind": "tender",
-      "title": "EPC PACKAGE WITH LAND FOR DEVELOPMENT OF UP TO 1200MW (900MW+300MW) ISTS\r\nCONNECTED GROUND MOUNTED SOLAR PV PROJECT NEAR ANANTAPUR SOLAR PRO",
-      "org": "NTPC Ltd",
-      "source": "NTPC Portal",
-      "source_url": "https://ntpctender.ntpc.co.in/NITDetails/NITs/30428",
-      "state": "Pan-India",
-      "value": null,
-      "capacity": 1200.0,
-      "deadline": "2026-12-21",
-      "detected": "2026-12-21",
-      "owner": "Unassigned",
-      "note": "4 | NRE-CS-5847-004(EPC)-9 Corrigendum | EPC PACKAGE WITH LAND FOR DEVELOPMENT OF UP TO 1200MW (900MW+300MW) ISTS\r\nCONNECTED GROUND MOUNTED SOLAR PV PROJECT NEAR ANANTAPUR SOLAR PROJECT\r\n(A.P.) OF NTPC REL (opens in a new tab) Renewable Energy | Renewable Energy | 21 Dec 2026 5:0",
-      "priority": 100,
-      "first_seen": "2026-12-17T18:34:34+00:00"
-    },
-    {
       "id": "SECI-4ac07ea4",
       "kind": "tender",
       "title": "700 MW ISTS-Connected Solar PV Power Projects in India under TBCB (C&I-1)",
@@ -51,23 +34,6 @@
       "note": " | SECI000278 | SECI-2026-TN000027 | SECI/C&P/IPP/15/0009/26-27 | 700 MW ISTS-Connected Solar PV Power Projects in India under TBCB (C&I-1) | 03/09/2026 | 31/12/2026 | View Details",
       "priority": 97,
       "first_seen": "2026-12-14T15:59:25+00:00"
-    },
-    {
-      "id": "NTPC-e8f4cb31",
-      "kind": "tender",
-      "title": "Supply, Installation, Commissioning & Comprehensive O&M and AMC of Robotic\r\nDry Module Cleaning System at 296MW Fatehgarh Solar PV Plant, Ja",
-      "org": "NTPC Ltd",
-      "source": "NTPC Portal",
-      "source_url": "https://ntpctender.ntpc.co.in/NITDetails/NITs/30585",
-      "state": "Rajasthan",
-      "value": null,
-      "capacity": 296.0,
-      "deadline": "2026-12-21",
-      "detected": "2026-12-21",
-      "owner": "Unassigned",
-      "note": "3 | GEM/2026/B/8324610 | Supply, Installation, Commissioning & Comprehensive O&M and AMC of Robotic\r\nDry Module Cleaning System at 296MW Fatehgarh Solar PV Plant, Jaisalmer, Rajasthan (opens in a new tab) Renewable Energy | Renewable Energy | 21 Dec 2026 5:00 PM | View tender GEM",
-      "priority": 90,
-      "first_seen": "2026-12-07T10:08:57+00:00"
     },
     {
       "id": "SECI-d2c77583",
