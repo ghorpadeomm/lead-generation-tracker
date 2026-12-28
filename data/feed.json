@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:30:18+00:00",
+  "updated_at": "2026-12-28T23:29:29+00:00",
   "items": [
     {
       "id": "SECI-2a037ca0",
@@ -48,7 +48,7 @@
       "deadline": "2026-12-31",
       "detected": "2026-12-28",
       "owner": "Unassigned",
-      "note": "4 | NRE-CS-5847-004(EPC)-9 Corrigendum | EPC PACKAGE WITH LAND FOR DEVELOPMENT OF UP TO 1200MW (900MW+300MW) ISTS\r\nCONNECTED GROUND MOUNTED SOLAR PV PROJECT NEAR ANANTAPUR SOLAR PROJECT\r\n(A.P.) OF NTPC REL (opens in a new tab) Renewable Energy | Renewable Energy | 31 Dec 2026 5:0",
+      "note": "2 | NRE-CS-5847-004(EPC)-9 Corrigendum | EPC PACKAGE WITH LAND FOR DEVELOPMENT OF UP TO 1200MW (900MW+300MW) ISTS\r\nCONNECTED GROUND MOUNTED SOLAR PV PROJECT NEAR ANANTAPUR SOLAR PROJECT\r\n(A.P.) OF NTPC REL (opens in a new tab) Renewable Energy | Renewable Energy | 31 Dec 2026 5:0",
       "priority": 100,
       "first_seen": "2026-12-28T08:30:18+00:00"
     },
@@ -65,7 +65,7 @@
       "deadline": "2026-12-31",
       "detected": "2026-12-28",
       "owner": "Unassigned",
-      "note": "5 | NRE-CS-5849-004(EPC)-9 Corrigendum | EPC PACKAGE WITH LAND FOR DEVELOPMENT OF 900MW ISTS CONNECTED GROUND\r\nMOUNTED SOLAR PV PROJECT NEAR KURNOOL SOLAR PROJECT (A.P.) (opens in a new tab) Renewable Energy | Renewable Energy | 31 Dec 2026 3:00 PM | View tender NRE-CS-5849-004(E",
+      "note": "3 | NRE-CS-5849-004(EPC)-9 Corrigendum | EPC PACKAGE WITH LAND FOR DEVELOPMENT OF 900MW ISTS CONNECTED GROUND\r\nMOUNTED SOLAR PV PROJECT NEAR KURNOOL SOLAR PROJECT (A.P.) (opens in a new tab) Renewable Energy | Renewable Energy | 31 Dec 2026 3:00 PM | View tender NRE-CS-5849-004(E",
       "priority": 100,
       "first_seen": "2026-12-28T08:30:18+00:00"
     },
@@ -82,26 +82,9 @@
       "deadline": "2026-12-31",
       "detected": "2026-12-28",
       "owner": "Unassigned",
-      "note": "6 | NRE-CS-5848-004(EPC)-9 Corrigendum | EPC PACKAGE WITH LAND FOR DEVELOPMENT OF UP TO 600MW (300MW+300MW) ISTS\r\nCONNECTED GROUND MOUNTED SOLAR PV PROJECT NEAR DHULE SOLAR PROJECT\r\n(MAHARASHTRA) (opens in a new tab) Renewable Energy | Renewable Energy | 31 Dec 2026 5:00 PM | Vie",
+      "note": "4 | NRE-CS-5848-004(EPC)-9 Corrigendum | EPC PACKAGE WITH LAND FOR DEVELOPMENT OF UP TO 600MW (300MW+300MW) ISTS\r\nCONNECTED GROUND MOUNTED SOLAR PV PROJECT NEAR DHULE SOLAR PROJECT\r\n(MAHARASHTRA) (opens in a new tab) Renewable Energy | Renewable Energy | 31 Dec 2026 5:00 PM | Vie",
       "priority": 100,
       "first_seen": "2026-12-28T08:30:18+00:00"
-    },
-    {
-      "id": "NTPC-e8f4cb31",
-      "kind": "tender",
-      "title": "Supply, Installation, Commissioning & Comprehensive O&M and AMC of Robotic\r\nDry Module Cleaning System at 296MW Fatehgarh Solar PV Plant, Ja",
-      "org": "NTPC Ltd",
-      "source": "NTPC Portal",
-      "source_url": "https://ntpctender.ntpc.co.in/NITDetails/NITs/30585",
-      "state": "Rajasthan",
-      "value": null,
-      "capacity": 296.0,
-      "deadline": "2026-12-28",
-      "detected": "2026-12-28",
-      "owner": "Unassigned",
-      "note": "3 | GEM/2026/B/8324610 Corrigendum | Supply, Installation, Commissioning & Comprehensive O&M and AMC of Robotic\r\nDry Module Cleaning System at 296MW Fatehgarh Solar PV Plant, Jaisalmer, Rajasthan (opens in a new tab) Renewable Energy | Renewable Energy | 28 Dec 2026 5:00 PM | Vie",
-      "priority": 90,
-      "first_seen": "2026-12-23T07:31:36+00:00"
     },
     {
       "id": "SECI-be29e2c6",
@@ -134,23 +117,6 @@
       "detected": "2026-12-28",
       "owner": "Unassigned",
       "note": " | SECI000295 | SECI-2026-TN000036 | SECI/C&P/PMC/11/07/2025-26 | RfS for setting up Solar PV Power Project for NHAI (Phase-I) under Tariff-Based Competitive Bidding | 28/10/2026 | 28/12/2026 | View Details",
-      "priority": 75,
-      "first_seen": "2026-12-14T15:59:25+00:00"
-    },
-    {
-      "id": "NTPC-2475f252",
-      "kind": "tender",
-      "title": "Supply of Power Quality Meter at NREL Chhattisgarh Solar Station-1 (opens in a new tab) Renewable Energy",
-      "org": "NTPC Ltd",
-      "source": "NTPC Portal",
-      "source_url": "https://ntpctender.ntpc.co.in/NITDetails/NITs/30621",
-      "state": "Chhattisgarh",
-      "value": null,
-      "capacity": null,
-      "deadline": "2026-12-28",
-      "detected": "2026-12-28",
-      "owner": "Unassigned",
-      "note": "1 | GEM/2026/B/8362946 | Supply of Power Quality Meter at NREL Chhattisgarh Solar Station-1 (opens in a new tab) Renewable Energy | Renewable Energy | 28 Dec 2026 4:00 PM | View tender GEM/2026/B/8362946 (opens in a new tab)",
       "priority": 75,
       "first_seen": "2026-12-14T15:59:25+00:00"
     },
