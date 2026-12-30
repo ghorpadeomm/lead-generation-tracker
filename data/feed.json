@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T08:11:31+00:00",
+  "updated_at": "2026-12-30T23:52:00+00:00",
   "items": [
     {
       "id": "SECI-2a037ca0",
@@ -104,20 +104,20 @@
       "first_seen": "2026-12-14T15:59:25+00:00"
     },
     {
-      "id": "SECI-d39f050c",
+      "id": "SECI-d2c77583",
       "kind": "tender",
-      "title": "Request for Selection (RfS Document) of Solar Power Developers for Setting up of 11,159 kW Grid-Connected Rooftop Solar PV Projects under RE",
+      "title": "RfS for setting up Solar PV Power Project for NHAI (Phase-I) under Tariff-Based Competitive Bidding",
       "org": "SECI",
       "source": "SECI Portal",
-      "source_url": "https://www.seci.co.in/tender-details/Ympy",
+      "source_url": "https://www.seci.co.in/tender-details/Ymty",
       "state": "Pan-India",
       "value": null,
-      "capacity": 11.16,
-      "deadline": "2026-12-15",
+      "capacity": null,
+      "deadline": "2027-01-06",
       "detected": "2026-12-30",
       "owner": "Unassigned",
-      "note": " | SECI000285 | SECI-2026-TN000031 | SECI/C&P/IPP/11/0009/26-27 | Request for Selection (RfS Document) of Solar Power Developers for Setting up of 11,159 kW Grid-Connected Rooftop Solar PV Projects under RESCO Mode through Tariff-Based Competitive Bidding (RTSPV-Tranche-XIV) | 01",
-      "priority": 63,
+      "note": " | SECI000295 | SECI-2026-TN000036 | SECI/C&P/PMC/11/07/2025-26 | RfS for setting up Solar PV Power Project for NHAI (Phase-I) under Tariff-Based Competitive Bidding | 28/10/2026 | 06/01/2027 | View Details",
+      "priority": 75,
       "first_seen": "2026-12-14T15:59:25+00:00"
     },
     {
@@ -138,21 +138,21 @@
       "first_seen": "2026-12-14T15:59:25+00:00"
     },
     {
-      "id": "SECI-d2c77583",
+      "id": "SECI-a214c44a",
       "kind": "tender",
-      "title": "RfS for setting up Solar PV Power Project for NHAI (Phase-I) under Tariff-Based Competitive Bidding",
+      "title": "EPC Tender for Grid-Connected 150 MW (AC) Solar PV Power Plant with 75 MW/ 300 MWh BESS at Aurangabad, Bihar, India",
       "org": "SECI",
       "source": "SECI Portal",
-      "source_url": "https://www.seci.co.in/tender-details/Ymty",
-      "state": "Pan-India",
+      "source_url": "https://www.seci.co.in/tender-details/Y2Jw",
+      "state": "Bihar",
       "value": null,
-      "capacity": null,
-      "deadline": "2026-12-28",
+      "capacity": 150.0,
+      "deadline": "2027-02-04",
       "detected": "2026-12-30",
       "owner": "Unassigned",
-      "note": " | SECI000295 | SECI-2026-TN000036 | SECI/C&P/PMC/11/07/2025-26 | RfS for setting up Solar PV Power Project for NHAI (Phase-I) under Tariff-Based Competitive Bidding | 28/10/2026 | 28/12/2026 | View Details",
-      "priority": 62,
-      "first_seen": "2026-12-14T15:59:25+00:00"
+      "note": " | SECI000307 | SECI-2026-TN000042 | SECI/C&P/OP/11/0008/26-27 | EPC Tender for Grid-Connected 150 MW (AC) Solar PV Power Plant with 75 MW/ 300 MWh BESS at Aurangabad, Bihar, India | 30/12/2026 | 04/02/2027 | View Details",
+      "priority": 58,
+      "first_seen": "2026-12-30T23:52:00+00:00"
     }
   ]
 }
