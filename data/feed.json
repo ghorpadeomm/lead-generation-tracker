@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:13:27+00:00",
+  "updated_at": "2026-12-31T20:39:06+00:00",
   "items": [
     {
       "id": "SECI-2a037ca0",
@@ -34,57 +34,6 @@
       "note": " | SECI000278 | SECI-2026-TN000027 | SECI/C&P/IPP/15/0009/26-27 | 700 MW ISTS-Connected Solar PV Power Projects in India under TBCB (C&I-1) | 03/09/2026 | 31/12/2026 | View Details",
       "priority": 100,
       "first_seen": "2026-12-14T15:59:25+00:00"
-    },
-    {
-      "id": "NTPC-7d662678",
-      "kind": "tender",
-      "title": "EPC PACKAGE WITH LAND FOR DEVELOPMENT OF UP TO 1200MW (900MW+300MW) ISTS\r\nCONNECTED GROUND MOUNTED SOLAR PV PROJECT NEAR ANANTAPUR SOLAR PRO",
-      "org": "NTPC Ltd",
-      "source": "NTPC Portal",
-      "source_url": "https://ntpctender.ntpc.co.in/NITDetails/NITs/30428",
-      "state": "Pan-India",
-      "value": null,
-      "capacity": 1200.0,
-      "deadline": "2026-12-31",
-      "detected": "2026-12-31",
-      "owner": "Unassigned",
-      "note": "2 | NRE-CS-5847-004(EPC)-9 Corrigendum | EPC PACKAGE WITH LAND FOR DEVELOPMENT OF UP TO 1200MW (900MW+300MW) ISTS\r\nCONNECTED GROUND MOUNTED SOLAR PV PROJECT NEAR ANANTAPUR SOLAR PROJECT\r\n(A.P.) OF NTPC REL (opens in a new tab) Renewable Energy | Renewable Energy | 31 Dec 2026 5:0",
-      "priority": 100,
-      "first_seen": "2026-12-28T08:30:18+00:00"
-    },
-    {
-      "id": "NTPC-2f2ccc81",
-      "kind": "tender",
-      "title": "EPC PACKAGE WITH LAND FOR DEVELOPMENT OF 900MW ISTS CONNECTED GROUND\r\nMOUNTED SOLAR PV PROJECT NEAR KURNOOL SOLAR PROJECT (A.P.) (opens in a",
-      "org": "NTPC Ltd",
-      "source": "NTPC Portal",
-      "source_url": "https://ntpctender.ntpc.co.in/NITDetails/NITs/30393",
-      "state": "Pan-India",
-      "value": null,
-      "capacity": 900.0,
-      "deadline": "2026-12-31",
-      "detected": "2026-12-31",
-      "owner": "Unassigned",
-      "note": "3 | NRE-CS-5849-004(EPC)-9 Corrigendum | EPC PACKAGE WITH LAND FOR DEVELOPMENT OF 900MW ISTS CONNECTED GROUND\r\nMOUNTED SOLAR PV PROJECT NEAR KURNOOL SOLAR PROJECT (A.P.) (opens in a new tab) Renewable Energy | Renewable Energy | 31 Dec 2026 3:00 PM | View tender NRE-CS-5849-004(E",
-      "priority": 100,
-      "first_seen": "2026-12-28T08:30:18+00:00"
-    },
-    {
-      "id": "NTPC-f2bf5308",
-      "kind": "tender",
-      "title": "EPC PACKAGE WITH LAND FOR DEVELOPMENT OF UP TO 600MW (300MW+300MW) ISTS\r\nCONNECTED GROUND MOUNTED SOLAR PV PROJECT NEAR DHULE SOLAR PROJECT\r",
-      "org": "NTPC Ltd",
-      "source": "NTPC Portal",
-      "source_url": "https://ntpctender.ntpc.co.in/NITDetails/NITs/30392",
-      "state": "Maharashtra",
-      "value": null,
-      "capacity": 600.0,
-      "deadline": "2026-12-31",
-      "detected": "2026-12-31",
-      "owner": "Unassigned",
-      "note": "4 | NRE-CS-5848-004(EPC)-9 Corrigendum | EPC PACKAGE WITH LAND FOR DEVELOPMENT OF UP TO 600MW (300MW+300MW) ISTS\r\nCONNECTED GROUND MOUNTED SOLAR PV PROJECT NEAR DHULE SOLAR PROJECT\r\n(MAHARASHTRA) (opens in a new tab) Renewable Energy | Renewable Energy | 31 Dec 2026 5:00 PM | Vie",
-      "priority": 100,
-      "first_seen": "2026-12-28T08:30:18+00:00"
     },
     {
       "id": "SECI-be29e2c6",
